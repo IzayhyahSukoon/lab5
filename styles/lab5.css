@@ -1,0 +1,100 @@
+/*
+filename: layout.css
+author: [Muhammad Ishaq Shoukat]
+created: [15-4-2026]
+last modified: [15-4-2026]
+description: lab05.html
+*/
+/* Step 2: Override Lab 4 hover effect */
+aside:hover {
+    display: block;
+}
+
+/* Menu paragraphs inline */
+.menu {
+    display: inline-block;
+}
+
+/* Remove list dots in nav menus */
+nav ul {
+    list-style: none;
+}
+
+/* Step 3: Box model styling */
+aside {
+  border: 4px inset purple;
+  border-radius: 14px;
+  margin: lem;
+  padding: lem;
+  background:url(image/fade.jpg) repeat-x top left;
+  float: right;
+}
+header {
+    border: 1px solid darkgray;
+    margin: 0.5em;
+    padding: 0.5em;
+    background-color: lightgray;
+    text-align: center;
+}
+
+footer {
+    border-top: 4px double blue; /* choose your colour */
+    clear: both;
+}
+
+/* Step 4: Floats and positioning */
+#lists {
+    float: left;
+    width: 45%;
+}
+
+#tables {
+    float: right;
+    width: 45%;
+}
+
+#hyperlinks {
+    clear: both;
+}
+
+#images {
+    float: right;
+}
+
+figure {
+    border: 2px solid #ccc;
+}
+
+/* Grouping selectors for widths and alignment */
+#lists, #tables, #images, #hyperlinks {
+    text-align: center;
+    width: 45%;
+}
+
+ol, ul, dl {
+    text-align: left;
+}
+
+article {
+    min-width: 30em;
+}
+
+/* Step 5: Footer paragraphs with pseudo classes */
+footer p {
+    display: inline-block;
+    width: 33%;
+}
+
+footer p:first-child {
+    float: left;
+}
+
+footer p:nth-child(2) {
+    text-align: center;
+}
+
+footer p:last-child {
+    float: right;
+    text-align: right;
+}
+

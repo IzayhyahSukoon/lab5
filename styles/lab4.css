@@ -1,0 +1,81 @@
+/*
+filename: lab04.css
+author: [Muhammad Ishaq Shoukat]
+created: [10-4-2926]
+last modified: [15-4-2026]
+description: lab04.html
+*/
+
+/* Step 3: Heading 1 styling */
+
+
+/* Universal selector: font + default colour */
+* {
+    font-family: Calibri, sans-serif;
+    color: #2F4F4F;
+}
+h1 {
+    color: purple;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+/* Heading 2 styling */
+h2 {
+    color: rgb(0,128,128);
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+/* Group selectors */
+aside, footer {
+    font-style: italic;
+}
+
+h1, h2, h3 {
+    font-family: Arial, sans-serif;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+/* ID selectors */
+#images {
+    text-align: center;
+}
+
+#headings {
+    color: red;
+}
+
+/* Class selectors */
+.special {
+    color: darkorange;
+    font-weight: bold;
+}
+
+.right-align {
+    text-align: right;
+}
+
+/* Contextual selectors */
+nav a {
+    text-decoration: none;
+    padding: 0.2em 0.6em;
+    border: 4px solid #ccc;
+}
+
+ol ul {
+    list-style-type: square;
+}
+
+/* Pseudo classes */
+aside:hover {
+    display: none;
+}
+
+nav a:hover {
+    background-color: lightblue;
+    border-color: darkblue;
+}
